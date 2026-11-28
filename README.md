@@ -17,7 +17,7 @@ Section: K-2
 
 ## About
 
-Mellora is a desktop image-processing application that demonstrates mathematical and linear algebra concepts through practical image transformations.
+Mellora is a desktop image-processing application that demonstrates mathematical and linear algebra concepts through image transformations.
 
 ## Features
 
