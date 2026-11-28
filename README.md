@@ -47,10 +47,105 @@ Mellora is a desktop image-processing application that demonstrates mathematical
 
 ## Features
 
-- Grayscale and black-and-white conversion
-- Brightness, contrast, and saturation adjustments
-- Image rotation and flipping
-- Live preview and PNG export
+### Image Adjustments
+
+<div align="left">
+<table>
+<tr>
+<td width="50%" valign="center">
+
+<img src="https://api.iconify.design/lucide/sun.svg?color=%23AC5ED6" width="22" />
+
+**Brightness**
+
+Adjust the overall luminance of an image.
+
+</td>
+<td width="50%" valign="center">
+
+<img src="https://api.iconify.design/lucide/contrast.svg?color=%23FAB991" width="22" />
+
+**Contrast**
+
+Control the difference between bright and dark areas.
+
+</td>
+</tr>
+<tr>
+<td valign="center">
+
+<img src="https://api.iconify.design/lucide/palette.svg?color=%23FAB991" width="22" />
+
+**Saturation**
+
+Adjust the intensity of image colours.
+
+</td>
+<td valign="center">
+
+<img src="https://api.iconify.design/lucide/rainbow.svg?color=%23AC5ED6" width="22" />
+
+**Hue**
+
+Shift colours across the hue spectrum.
+
+</td>
+</tr>
+<tr>
+<td valign="center">
+
+<img src="https://api.iconify.design/lucide/thermometer-sun.svg?color=%23AC5ED6" width="22" />
+
+**Warmth**
+
+Adjust the warm and cool tones.
+
+</td>
+<td valign="center">
+
+<img src="https://api.iconify.design/lucide/blend.svg?color=%23FAB991" width="22" />
+
+**Opacity**
+
+Control image transparency.
+
+</td>
+</tr>
+<tr>
+<td valign="center">
+
+<img src="https://api.iconify.design/lucide/circle-dot.svg?color=%23FAB991" width="22" />
+
+**Grayscale**
+
+Convert images into shades of gray.
+
+</td>
+<td valign="center">
+
+<img src="https://api.iconify.design/lucide/sun-moon.svg?color=%23AC5ED6" width="22" />
+
+**Inversion**
+
+Invert the image's colour values.
+
+</td>
+</tr>
+</table>
+</div>
+
+### Geometric Transformations
+
+- **Horizontal Flip:** Mirror an image horizontally.
+- **Vertical Flip:** Mirror an image vertically.
+- **Rotation:** Rotate images clockwise or counterclockwise.
+
+### Editing Experience
+
+- **Live Preview:** See adjustments as they happen.
+- **Interactive Controls:** Fine-tune transformations using sliders.
+- **Reset:** Restore adjustments to their defaults.
+- **PNG Export:** Save processed images.
 
 ## Built With
 
