@@ -38,7 +38,7 @@ Prebuilt versions are available for Linux, Windows, and macOS.
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the **GNU General Public License v3.0**.
 
 ## Development
 
