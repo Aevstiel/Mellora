@@ -7,7 +7,7 @@
 A desktop application exploring image processing through linear algebra.
 
 [![License](https://img.shields.io/badge/License-GNU_GPL_v3-AC5ED6?style=flat&labelColor=3F3144)](LICENSE)
-[![Platforms](https://img.shields.io/badge/Platforms-Linux%20%E2%86%92%20Latest%20Release-E3BFF2?style=flat&labelColor=3F3144)](https://github.com/Aevstiel/Mellora/releases/latest)
+[![Platforms](https://img.shields.io/badge/Platforms-Linux_%7C_Windows_%7C_macOS-E3BFF2?style=flat&labelColor=3F3144)](https://github.com/Aevstiel/Mellora/releases/latest)
 [![Status](https://img.shields.io/badge/Status-Ready_%26_Packaged-FAB991?style=flat&labelColor=3F3144)](https://github.com/Aevstiel/Mellora/releases/latest)
 
 </div>
