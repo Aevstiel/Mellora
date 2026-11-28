@@ -11,19 +11,19 @@ A desktop application exploring image processing through linear algebra.
 
 <div align="center">
 
-<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-windows-x86_64-setup.exe">
+<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-0.1.0-windows-x86_64.msi">
 <img src="https://img.shields.io/badge/Windows-3F3144?style=flat&logo=data:image%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzdGQ0FGRiIgZD0iTTIgMmg5djlIMnpNMTMgMmg5djloLTl6TTIgMTNoOXY5SDJ6TTEzIDEzaDl2OWgtOXoiLz48L3N2Zz4%3D" height="20" alt="Windows 11">
 </a>
-<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-macos-aarch64.dmg">
+<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-0.1.0-macos-aarch64.dmg">
   <img src="https://img.shields.io/badge/macOS-3F3144?style=flat&logo=apple&logoColor=E5E1E2" height="25" alt="macOS">
 </a>
-<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-debian-x86_64.deb">
+<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-0.1.0-debian-x86_64.deb">
   <img src="https://img.shields.io/badge/Debian-3F3144?style=flat&logo=debian&logoColor=FE3878" height="25" alt="Debian">
 </a>
-<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-redhat-x86_64.rpm">
+<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-0.1.0-redhat-x86_64.rpm">
   <img src="https://img.shields.io/badge/Red%20Hat-3F3144?style=flat&logo=redhat&logoColor=CC4B63" height="25" alt="Red Hat">
 </a>
-<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-linux-x86_64.AppImage">
+<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-0.1.0-linux-x86_64.AppImage">
   <img src="https://img.shields.io/badge/AppImage-3F3144?style=flat&logo=linux&logoColor=E8B3FF" height="25" alt="AppImage">
 </a>
 
