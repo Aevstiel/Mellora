@@ -7,9 +7,27 @@
 A desktop application exploring image processing through linear algebra.
 
 [![License](https://img.shields.io/badge/License-GNU_GPL_v3-AC5ED6?style=flat&labelColor=3F3144)](LICENSE)
-[![Platforms](https://img.shields.io/badge/Platforms-Linux_%7C_Windows_%7C_macOS-E3BFF2?style=flat&labelColor=3F3144)](https://github.com/Aevstiel/Mellora/releases/latest)
 [![Status](https://img.shields.io/badge/Status-Ready_%26_Packaged-FAB991?style=flat&labelColor=3F3144)](https://github.com/Aevstiel/Mellora/releases/latest)
 
+<div align="center">
+
+<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-windows-x86_64-setup.exe">
+<img src="https://img.shields.io/badge/Windows-3F3144?style=flat&logo=data:image%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzdGQ0FGRiIgZD0iTTIgMmg5djlIMnpNMTMgMmg5djloLTl6TTIgMTNoOXY5SDJ6TTEzIDEzaDl2OWgtOXoiLz48L3N2Zz4%3D" height="20" alt="Windows 11">
+</a>
+<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-macos-aarch64.dmg">
+  <img src="https://img.shields.io/badge/macOS-3F3144?style=flat&logo=apple&logoColor=E5E1E2" height="25" alt="macOS">
+</a>
+<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-debian-x86_64.deb">
+  <img src="https://img.shields.io/badge/Debian-3F3144?style=flat&logo=debian&logoColor=FE3878" height="25" alt="Debian">
+</a>
+<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-redhat-x86_64.rpm">
+  <img src="https://img.shields.io/badge/Red%20Hat-3F3144?style=flat&logo=redhat&logoColor=CC4B63" height="25" alt="Red Hat">
+</a>
+<a href="https://github.com/aevstiel/Mellora/releases/latest/download/Mellora-linux-x86_64.AppImage">
+  <img src="https://img.shields.io/badge/AppImage-3F3144?style=flat&logo=linux&logoColor=E8B3FF" height="25" alt="AppImage">
+</a>
+
+</div>
 </div>
 
 ## Project Members
